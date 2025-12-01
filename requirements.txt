@@ -1,0 +1,8 @@
+streamlit
+matplotlib
+numpy
+qiskit
+qiskit-aer
+typing_extensions
+sympy
+scipy
